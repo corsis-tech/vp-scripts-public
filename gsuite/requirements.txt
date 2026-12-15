@@ -1,5 +1,5 @@
 cachetools==8.0.2
-certifi==2026.10.19
+certifi==2026.11.20
 charset-normalizer==3.5.1
 dnspython==2.9.2
 google-api-core==2.23.0
